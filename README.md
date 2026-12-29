@@ -21,6 +21,7 @@
 | [0053-maximum-subarray](https://github.com/vaishnavi9449/LeetCode/tree/master/0053-maximum-subarray) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vaishnavi9449/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0349-intersection-of-two-arrays](https://github.com/vaishnavi9449/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0463-island-perimeter](https://github.com/vaishnavi9449/LeetCode/tree/master/0463-island-perimeter) |
 | [0561-array-partition](https://github.com/vaishnavi9449/LeetCode/tree/master/0561-array-partition) |
@@ -130,6 +131,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vaishnavi9449/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vaishnavi9449/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/vaishnavi9449/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -165,6 +167,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vaishnavi9449/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vaishnavi9449/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/vaishnavi9449/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -208,6 +211,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0897-increasing-order-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0897-increasing-order-search-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -254,6 +258,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/vaishnavi9449/LeetCode/tree/master/0053-maximum-subarray) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vaishnavi9449/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vaishnavi9449/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Memoization
 |  |
 | ------- |
